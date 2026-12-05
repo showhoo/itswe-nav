@@ -178,3 +178,15 @@ Issues and PRs welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for the developme
 
 **Credits**: VPS sponsored by [Chuangwit](https://www.chuangwit.com); gallery icons from [Dashboard Icons](https://github.com/homarr-labs/dashboard-icons) (MIT) and [Simple Icons](https://github.com/simple-icons/simple-icons) (CC0); favicon service by [favicon.im](https://favicon.im); legacy `<dialog>` support via [dialog-polyfill](https://github.com/GoogleChrome/dialog-polyfill) (MIT).
 </div>
+
+## Maintainer
+
+<p>
+  <a href="https://tiwa.si/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://tiwa.si/assets/brand/badge-maintained-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://tiwa.si/assets/brand/badge-maintained-light.svg">
+      <img alt="Maintained by tiwa.si" src="https://tiwa.si/assets/brand/badge-maintained-dark.svg" height="28">
+    </picture>
+  </a>
+</p>
